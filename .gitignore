@@ -1,0 +1,32 @@
+# Dependencies & build output
+node_modules
+dist
+coverage
+playwright-report
+test-results
+
+# Environment & Firebase / cloud secrets (keep .env.example as template)
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+*credentials*.json
+*.pem
+*.key
+
+# Payroll exports & encrypted backups (never commit business or staff data)
+*.elev8backup
+*.xlsx
+*.xls
+*.csv
+*.pdf
+
+# Local CLI caches & logs
+.firebase/
+.wrangler/
+*-debug.log
+npm-debug.log*
+
+# OS junk
+.DS_Store
+Thumbs.db

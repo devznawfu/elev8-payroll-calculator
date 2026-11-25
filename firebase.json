@@ -1,0 +1,21 @@
+{
+  "firestore": {
+    "database": "(default)",
+    "location": "us-west2",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Elev8 SLS Payroll",
+        "authorizedRedirectUris": [
+          "https://elev8-sls-payroll.firebaseapp.com/__/auth/handler",
+          "https://elev8-sls-payroll.pages.dev/__/auth/handler",
+          "http://localhost:4173"
+        ]
+      }
+    }
+  }
+}
