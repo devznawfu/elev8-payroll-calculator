@@ -548,8 +548,36 @@
   mix-blend-mode: multiply;
 }
 
-/* Rich warm-olive-to-gold architectural gradient behind the right-side vault container */
+/* Rich warm-olive-to-gold architectural gradient behind the right-side vault container.
+   Pins dark-vault CSS tokens so the right panel stays legible even when Light Mode is active. */
 .vault-stage-bg {
+  color-scheme: dark;
+  --bg: #101412;
+  --bg-rgb: 16 20 18;
+  --surface: #181e1b;
+  --surface-rgb: 24 30 27;
+  --surface-2: #141916;
+  --surface-2-rgb: 20 25 22;
+  --text: #eceae3;
+  --text-rgb: 236 234 227;
+  --muted: #96a096;
+  --muted-rgb: 150 160 150;
+  --border: #26302a;
+  --border-rgb: 38 48 42;
+  --accent: #4c6b2f;
+  --accent-rgb: 76 107 47;
+  --accent-bright: #7da650;
+  --accent-ink: #fbfaf6;
+  --accent-text: #a9cf77;
+  --accent-text-rgb: 169 207 119;
+  --accent-soft: #22301c;
+  --accent-soft-rgb: 34 48 28;
+  --badge-bg: #35280d;
+  --badge-fg: #e7b854;
+  --danger: #e9756d;
+  --danger-rgb: 233 117 109;
+  --danger-bg: #3b1414;
+  --success: #68c488;
   position: relative;
   overflow: hidden;
   background-color: #101412;
